@@ -20,3 +20,13 @@ vulnerabilities:
       X-Ray SDK Go release ships that upgrade.
       https://github.com/advisories/GHSA-75pg-wvh3-34jr
     expired_at: 2027-02-22
+  - id: CVE-2026-116591
+    purls:
+      - "pkg:golang/github.com/klauspost/compress@v1.18.7"
+    statement: >-
+      Temporarily suppress CVE-2026-116591 in github.com/klauspost/compress
+      v1.18.7, which the published v2.0.5 release still depends on. master
+      already uses v1.20.4 through the fasthttp v1.79.0 bump (#544). Remove
+      this suppression after the next X-Ray SDK Go release ships that upgrade.
+      https://github.com/advisories/GHSA-fpmh-frq8-7rj8
+    expired_at: 2027-02-22
