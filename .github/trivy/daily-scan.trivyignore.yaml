@@ -30,3 +30,23 @@ vulnerabilities:
       this suppression after the next X-Ray SDK Go release ships that upgrade.
       https://github.com/advisories/GHSA-fpmh-frq8-7rj8
     expired_at: 2027-02-22
+  - id: CVE-2026-97044
+    purls:
+      - "pkg:golang/golang.org/x/net@v0.60.0"
+    statement: >-
+      Temporarily suppress CVE-2026-97044 in golang.org/x/net v0.60.0, which
+      the published v2.0.5 release still depends on. master uses
+      golang.org/x/net v0.64.0 (#548). Remove this suppression after the next
+      X-Ray SDK Go release ships that upgrade.
+      https://github.com/advisories/GHSA-h87h-c7mg-j78c
+    expired_at: 2027-02-22
+  - id: CVE-2026-97047
+    purls:
+      - "pkg:golang/golang.org/x/net@v0.60.0"
+    statement: >-
+      Temporarily suppress CVE-2026-97047 in golang.org/x/net v0.60.0, which
+      the published v2.0.5 release still depends on. master uses
+      golang.org/x/net v0.64.0 (#548). Remove this suppression after the next
+      X-Ray SDK Go release ships that upgrade.
+      https://github.com/advisories/GHSA-2r57-3jv8-m8j5
+    expired_at: 2027-02-22
